@@ -63,7 +63,7 @@ The name of the font in the font selection menu is `Liga Monaco` and `LigaMonaco
 The complete list of ligatures supported by this font can be found in the [test.md](assets/test.md) file.
 
 ## Building from source
-On macOS, with Homebrew `fontforge`, `harfbuzz` and `fontconfig` installed, run `builder/tools/release.sh`. It builds every font from the system Monaco, applies the Nerd Fonts patch, runs all the checks and writes the result to `builder/out/release/`. Checksums of the shipped files are in [`SHA256SUMS`](SHA256SUMS). See [`builder/README.md`](builder/README.md) for details.
+On macOS, with Homebrew `fontforge`, `harfbuzz` and `fontconfig` installed, run `builder/tools/release.sh`. It builds every font from the system Monaco, applies the Nerd Fonts patch, runs all the checks and writes the result to `builder/out/release/`. Checksums of the shipped files are in [`SHA256SUMS`](SHA256SUMS). The base font, an unmodified copy of the system `Monaco.ttf` (version 22.0d2e1, macOS 27.0), is kept in [`fonts-origin/`](fonts-origin/README.md). See [`builder/README.md`](builder/README.md) for details.
 
 ## Related Projects and Acknowledgements
 - [monaco-nerd-font ](https://github.com/thep0y/monaco-nerd-font)

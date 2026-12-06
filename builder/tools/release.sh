@@ -12,6 +12,11 @@ py=.venv/bin/python
 # fixed head.modified -> byte-identical rebuilds (fontTools honours SOURCE_DATE_EPOCH)
 export SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH:-$(git log -1 --format=%ct 2>/dev/null || echo 0)}
 tools/get_patcher.sh >/dev/null
+# the base is read from this Mac; say so if it is not the copy in fonts-origin/
+ref=../fonts-origin/Monaco.ttf
+if [[ -f $ref ]] && ! cmp -s /System/Library/Fonts/Monaco.ttf $ref; then
+  print -u2 "warning: /System/Library/Fonts/Monaco.ttf differs from fonts-origin/Monaco.ttf (other macOS release?); outputs will not match SHA256SUMS"
+fi
 $py build.py --stage full --all --family "Liga Monaco" --outdir out/full --fea-out out/full/calt.fea
 $py patch_nerd.py --indir out/full --outdir out/nerd
 $py patch_nerd.py --indir out/full --outdir out/nerd-nativebox --box native --style Regular   # comparison sheet only
