@@ -1,0 +1,3197 @@
+[
+ {
+  "seq": "<<->>",
+  "old_glyph": "lig.133",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "-",
+     ">",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "-",
+     ">",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "####",
+  "old_glyph": "lig.132",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "#",
+     "#",
+     "#"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "#",
+     "#",
+     "#",
+     "#"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<!--",
+  "old_glyph": "lig.131",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "!",
+     "-",
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "!",
+     "-",
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<==>",
+  "old_glyph": "lig.130",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "=",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "=",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<|||",
+  "old_glyph": "lig.129",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "|",
+     "|",
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "|",
+     "|",
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|||>",
+  "old_glyph": "lig.128",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "|",
+     "|",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "|",
+     "|",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "_|_",
+  "old_glyph": "lig.127",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "_"
+    ],
+    "input": "_",
+    "lookahead": [
+     "|",
+     "_"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "_",
+    "lookahead": [
+     "|",
+     "_",
+     "_"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "///",
+  "old_glyph": "lig.126",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "/"
+    ],
+    "input": "/",
+    "lookahead": [
+     "/",
+     "/"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "/",
+    "lookahead": [
+     "/",
+     "/",
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "/==",
+  "old_glyph": "lig.125",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "/"
+    ],
+    "input": "/",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "/",
+    "lookahead": [
+     "=",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "+++",
+  "old_glyph": "lig.124",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "+"
+    ],
+    "input": "+",
+    "lookahead": [
+     "+",
+     "+"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "+",
+    "lookahead": [
+     "+",
+     "+",
+     "+"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "...",
+  "old_glyph": "lig.123",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "."
+    ],
+    "input": ".",
+    "lookahead": [
+     ".",
+     "."
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ".",
+    "lookahead": [
+     ".",
+     ".",
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "..<",
+  "old_glyph": "lig.122",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "."
+    ],
+    "input": ".",
+    "lookahead": [
+     ".",
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ".",
+    "lookahead": [
+     ".",
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "..=",
+  "old_glyph": "lig.121",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "."
+    ],
+    "input": ".",
+    "lookahead": [
+     ".",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ".",
+    "lookahead": [
+     ".",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#_(",
+  "old_glyph": "lig.120",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "_",
+     "("
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "_",
+     "(",
+     "("
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "###",
+  "old_glyph": "lig.119",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "#",
+     "#"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "#",
+     "#",
+     "#"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "</>",
+  "old_glyph": "lig.118",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "/",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "/",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<+>",
+  "old_glyph": "lig.117",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "+",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "+",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<<<",
+  "old_glyph": "lig.116",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<<-",
+  "old_glyph": "lig.115",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<<=",
+  "old_glyph": "lig.114",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<-<",
+  "old_glyph": "lig.113",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "-",
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "-",
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<--",
+  "old_glyph": "lig.112",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "-",
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<->",
+  "old_glyph": "lig.111",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "-",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "-",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<-|",
+  "old_glyph": "lig.110",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "-",
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "-",
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<=<",
+  "old_glyph": "lig.109",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<=>",
+  "old_glyph": "lig.108",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "=",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "=",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<==",
+  "old_glyph": "lig.107",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<=|",
+  "old_glyph": "lig.106",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<$>",
+  "old_glyph": "lig.105",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "$",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "$",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<|>",
+  "old_glyph": "lig.104",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "|",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "|",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<||",
+  "old_glyph": "lig.103",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "|",
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "|",
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<*>",
+  "old_glyph": "lig.102",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "*",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "*",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<~>",
+  "old_glyph": "lig.101",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "~",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "~",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<~~",
+  "old_glyph": "lig.100",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "~",
+     "~"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "~",
+     "~",
+     "~"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "-<<",
+  "old_glyph": "lig.99",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     "<",
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     "<",
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "---",
+  "old_glyph": "lig.98",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     "-",
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "-->",
+  "old_glyph": "lig.97",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     "-",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     "-",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "->>",
+  "old_glyph": "lig.96",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     ">",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">->",
+  "old_glyph": "lig.95",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     "-",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     "-",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">>-",
+  "old_glyph": "lig.94",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     ">",
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     ">",
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">>>",
+  "old_glyph": "lig.93",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     ">",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">>=",
+  "old_glyph": "lig.92",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     ">",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     ">",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">=>",
+  "old_glyph": "lig.91",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     "=",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     "=",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "!!.",
+  "old_glyph": "lig.90",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "!"
+    ],
+    "input": "!",
+    "lookahead": [
+     "!",
+     "."
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "!",
+    "lookahead": [
+     "!",
+     ".",
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "!==",
+  "old_glyph": "lig.89",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "!"
+    ],
+    "input": "!",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "!",
+    "lookahead": [
+     "=",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "=/=",
+  "old_glyph": "lig.88",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     "/",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     "/",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "=<<",
+  "old_glyph": "lig.87",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     "<",
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     "<",
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "=>>",
+  "old_glyph": "lig.86",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     ">",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "=!=",
+  "old_glyph": "lig.85",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     "!",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     "!",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "==>",
+  "old_glyph": "lig.84",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     "=",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     "=",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "===",
+  "old_glyph": "lig.83",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     "=",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "=:=",
+  "old_glyph": "lig.82",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     ":",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     ":",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "::=",
+  "old_glyph": "lig.81",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ":"
+    ],
+    "input": ":",
+    "lookahead": [
+     ":",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ":",
+    "lookahead": [
+     ":",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ":::",
+  "old_glyph": "lig.80",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ":"
+    ],
+    "input": ":",
+    "lookahead": [
+     ":",
+     ":"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ":",
+    "lookahead": [
+     ":",
+     ":",
+     ":"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|->",
+  "old_glyph": "lig.79",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "-",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "-",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|=>",
+  "old_glyph": "lig.78",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "=",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "=",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "||-",
+  "old_glyph": "lig.77",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "|",
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "|",
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "||>",
+  "old_glyph": "lig.76",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "|",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "|",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "||=",
+  "old_glyph": "lig.75",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "|",
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "|",
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "***",
+  "old_glyph": "lig.74",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "*"
+    ],
+    "input": "*",
+    "lookahead": [
+     "*",
+     "*"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "*",
+    "lookahead": [
+     "*",
+     "*",
+     "*"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "~~>",
+  "old_glyph": "lig.73",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "~"
+    ],
+    "input": "~",
+    "lookahead": [
+     "~",
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "~",
+    "lookahead": [
+     "~",
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "__",
+  "old_glyph": "lig.72",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "_"
+    ],
+    "input": "_",
+    "lookahead": [
+     "_"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "_",
+    "lookahead": [
+     "_",
+     "_"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "//",
+  "old_glyph": "lig.71",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "/"
+    ],
+    "input": "/",
+    "lookahead": [
+     "/"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "/",
+    "lookahead": [
+     "/",
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "/>",
+  "old_glyph": "lig.70",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "/"
+    ],
+    "input": "/",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "/",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "/=",
+  "old_glyph": "lig.69",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "/"
+    ],
+    "input": "/",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "/",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "/\\",
+  "old_glyph": "lig.68",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "/"
+    ],
+    "input": "/",
+    "lookahead": [
+     "\\"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "/",
+    "lookahead": [
+     "\\",
+     "\\"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "/*",
+  "old_glyph": "lig.67",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "/"
+    ],
+    "input": "/",
+    "lookahead": [
+     "*"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "/",
+    "lookahead": [
+     "*",
+     "*"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ";;",
+  "old_glyph": "lig.66",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ";"
+    ],
+    "input": ";",
+    "lookahead": [
+     ";"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ";",
+    "lookahead": [
+     ";",
+     ";"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "??",
+  "old_glyph": "lig.65",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "?"
+    ],
+    "input": "?",
+    "lookahead": [
+     "?"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "?",
+    "lookahead": [
+     "?",
+     "?"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "?.",
+  "old_glyph": "lig.64",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "?"
+    ],
+    "input": "?",
+    "lookahead": [
+     "."
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "?",
+    "lookahead": [
+     ".",
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "?=",
+  "old_glyph": "lig.63",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "?"
+    ],
+    "input": "?",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "?",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "++",
+  "old_glyph": "lig.62",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "+"
+    ],
+    "input": "+",
+    "lookahead": [
+     "+"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "+",
+    "lookahead": [
+     "+",
+     "+"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "+>",
+  "old_glyph": "lig.61",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "+"
+    ],
+    "input": "+",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "+",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ".?",
+  "old_glyph": "lig.60",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "."
+    ],
+    "input": ".",
+    "lookahead": [
+     "?"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ".",
+    "lookahead": [
+     "?",
+     "?"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "..",
+  "old_glyph": "lig.59",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "."
+    ],
+    "input": ".",
+    "lookahead": [
+     "."
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ".",
+    "lookahead": [
+     ".",
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ".-",
+  "old_glyph": "lig.58",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "."
+    ],
+    "input": ".",
+    "lookahead": [
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ".",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ".=",
+  "old_glyph": "lig.57",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "."
+    ],
+    "input": ".",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ".",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "%%",
+  "old_glyph": "lig.56",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "%"
+    ],
+    "input": "%",
+    "lookahead": [
+     "%"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "%",
+    "lookahead": [
+     "%",
+     "%"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#_",
+  "old_glyph": "lig.55",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "_"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "_",
+     "_"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#?",
+  "old_glyph": "lig.54",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "?"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "?",
+     "?"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#(",
+  "old_glyph": "lig.53",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "("
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "(",
+     "("
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "##",
+  "old_glyph": "lig.52",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "#"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "#",
+     "#"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#!",
+  "old_glyph": "lig.51",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "!"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "!",
+     "!"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#=",
+  "old_glyph": "lig.50",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#:",
+  "old_glyph": "lig.49",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     ":"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     ":",
+     ":"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#[",
+  "old_glyph": "lig.48",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "["
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "[",
+     "["
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "#{",
+  "old_glyph": "lig.47",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "#"
+    ],
+    "input": "#",
+    "lookahead": [
+     "{"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "#",
+    "lookahead": [
+     "{",
+     "{"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "</",
+  "old_glyph": "lig.46",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "/"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "/",
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<+",
+  "old_glyph": "lig.45",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "+"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "+",
+     "+"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<<",
+  "old_glyph": "lig.44",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<-",
+  "old_glyph": "lig.43",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<>",
+  "old_glyph": "lig.42",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<=",
+  "old_glyph": "lig.41",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<$",
+  "old_glyph": "lig.40",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "$"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "$",
+     "$"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<:",
+  "old_glyph": "lig.39",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     ":"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     ":",
+     ":"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<|",
+  "old_glyph": "lig.38",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<*",
+  "old_glyph": "lig.37",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "*"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "*",
+     "*"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "<~",
+  "old_glyph": "lig.36",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "<"
+    ],
+    "input": "<",
+    "lookahead": [
+     "~"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "<",
+    "lookahead": [
+     "~",
+     "~"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "-<",
+  "old_glyph": "lig.35",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "--",
+  "old_glyph": "lig.34",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "->",
+  "old_glyph": "lig.33",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "-|",
+  "old_glyph": "lig.32",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "-~",
+  "old_glyph": "lig.31",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "-"
+    ],
+    "input": "-",
+    "lookahead": [
+     "~"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "-",
+    "lookahead": [
+     "~",
+     "~"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">-",
+  "old_glyph": "lig.30",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">>",
+  "old_glyph": "lig.29",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">=",
+  "old_glyph": "lig.28",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ">:",
+  "old_glyph": "lig.27",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ">"
+    ],
+    "input": ">",
+    "lookahead": [
+     ":"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ">",
+    "lookahead": [
+     ":",
+     ":"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "!!",
+  "old_glyph": "lig.26",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "!"
+    ],
+    "input": "!",
+    "lookahead": [
+     "!"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "!",
+    "lookahead": [
+     "!",
+     "!"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "!=",
+  "old_glyph": "lig.25",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "!"
+    ],
+    "input": "!",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "!",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "=>",
+  "old_glyph": "lig.24",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "==",
+  "old_glyph": "lig.23",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "="
+    ],
+    "input": "=",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "=",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "$>",
+  "old_glyph": "lig.22",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "$"
+    ],
+    "input": "$",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "$",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ":<",
+  "old_glyph": "lig.21",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ":"
+    ],
+    "input": ":",
+    "lookahead": [
+     "<"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ":",
+    "lookahead": [
+     "<",
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ":>",
+  "old_glyph": "lig.20",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ":"
+    ],
+    "input": ":",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ":",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": ":=",
+  "old_glyph": "lig.19",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ":"
+    ],
+    "input": ":",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ":",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "::",
+  "old_glyph": "lig.18",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     ":"
+    ],
+    "input": ":",
+    "lookahead": [
+     ":"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": ":",
+    "lookahead": [
+     ":",
+     ":"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "]#",
+  "old_glyph": "lig.17",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "]"
+    ],
+    "input": "]",
+    "lookahead": [
+     "#"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "]",
+    "lookahead": [
+     "#",
+     "#"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "[|",
+  "old_glyph": "lig.16",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "["
+    ],
+    "input": "[",
+    "lookahead": [
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "[",
+    "lookahead": [
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "{|",
+  "old_glyph": "lig.15",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "{"
+    ],
+    "input": "{",
+    "lookahead": [
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "{",
+    "lookahead": [
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|-",
+  "old_glyph": "lig.14",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|>",
+  "old_glyph": "lig.13",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|=",
+  "old_glyph": "lig.12",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|]",
+  "old_glyph": "lig.11",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "]"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "]",
+     "]"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "|}",
+  "old_glyph": "lig.10",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "}"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "}",
+     "}"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "||",
+  "old_glyph": "lig.9",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "|"
+    ],
+    "input": "|",
+    "lookahead": [
+     "|"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "|",
+    "lookahead": [
+     "|",
+     "|"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "\\/",
+  "old_glyph": "lig.8",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "\\"
+    ],
+    "input": "\\",
+    "lookahead": [
+     "/"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "\\",
+    "lookahead": [
+     "/",
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "*/",
+  "old_glyph": "lig.7",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "*"
+    ],
+    "input": "*",
+    "lookahead": [
+     "/"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "*",
+    "lookahead": [
+     "/",
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "*>",
+  "old_glyph": "lig.6",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "*"
+    ],
+    "input": "*",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "*",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "**",
+  "old_glyph": "lig.5",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "*"
+    ],
+    "input": "*",
+    "lookahead": [
+     "*"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "*",
+    "lookahead": [
+     "*",
+     "*"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "~-",
+  "old_glyph": "lig.4",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "~"
+    ],
+    "input": "~",
+    "lookahead": [
+     "-"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "~",
+    "lookahead": [
+     "-",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "~>",
+  "old_glyph": "lig.3",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "~"
+    ],
+    "input": "~",
+    "lookahead": [
+     ">"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "~",
+    "lookahead": [
+     ">",
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "~~",
+  "old_glyph": "lig.2",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "~"
+    ],
+    "input": "~",
+    "lookahead": [
+     "~"
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "~",
+    "lookahead": [
+     "~",
+     "~"
+    ]
+   }
+  ]
+ },
+ {
+  "seq": "^=",
+  "old_glyph": "lig.1",
+  "ignore_contexts": [
+   {
+    "backtrack": [
+     "^"
+    ],
+    "input": "^",
+    "lookahead": [
+     "="
+    ]
+   },
+   {
+    "backtrack": [],
+    "input": "^",
+    "lookahead": [
+     "=",
+     "="
+    ]
+   }
+  ]
+ }
+]

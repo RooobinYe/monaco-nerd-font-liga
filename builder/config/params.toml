@@ -1,0 +1,135 @@
+# Monaco-native ligature parameters.
+#
+# Geometry (stroke widths, bar heights, chevron angles, slash slope ...) is NOT set
+# here: it is measured from the base glyphs of each weight (see monaco_liga/base.py),
+# so Bold automatically gets Bold strokes.  This file only holds design decisions.
+
+[variant]
+"<=" = "native"     # "native": Monaco's own ≤/≥ glyph centred in 2 cells
+                    # "wide"  : native ≤ layout stretched over both cells
+"<=bar" = "flat"    # bar under ≤/≥: "flat" (native) or "slanted" (⩽, parallel to the arm)
+"!=" = "long"       # ≠ slash length: "native" | "opbox" | "long"  (see designs.slash_span)
+"===" = "triple"    # "triple": joined ≡ (Monaco's own equivalence bars)
+                    # "double": joined == bars, just longer
+"/=" = "spaced"     # /= /== : "spaced" (divide-assign: / and = kept apart) | "ne" (Haskell ≠)
+
+[geometry]
+# --- spacing of separate components (all non-fused groups, every weight)
+min_gap = 100             # white between two separate components never below this
+                          # (Monaco's own tightest pair `</` is 115 apart)
+# --- ≠ / ≤
+ne_overhang_native = 186  # Monaco's own ≠: slash 101..977 around bars 287..791
+ne_overhang_long = 528    # old Fira `!=` proportion (slash ≈ 3.1 × bar block)
+ne_desc_margin = 10       # ≠ slashes never go lower than this above the descender of `p`
+le_slant_inset = 60       # slanted ≤ bar: left end cut this far from the tip
+le_wide_width = 1900      # chevron width for the "wide" ≤ variant
+slash_eq_shift = 120      # /= /== "ne" variant: slash centre right of the `/` cell centre
+# --- restored ligatures (Fira Code 6.2 rules)
+amp_gap = 45              # && : white between the two interlocked & (never fused)
+www_span_ratio = 0.95     # www: run is this share of three loose w's ...
+www_gap = 60              # ... with this much white between neighbouring top terminals
+tilde_at_bury = 70        # ~@: how far the tilde tail reaches into the @ ring
+# --- brackets, shapes
+bracket_bar_gap = 150     # [| |] : gap between bracket stem and the inner stem
+brace_bar_gap = 160       # {| |} : white between the brace hooks and the bar
+diamond_overlap = 60      # <> : arm ends overlap when the chevrons meet
+triangle_overlap = 70     # |> <| : closing bar reaches this far into the arm ends
+tri_scale = 1.25          # |> <| ||> ...: triangle size relative to the native chevron
+# --- arrows and waves
+chev_run_white = 140      # ->> <<= << ...: white between nested chevrons, perpendicular
+                          # to the arms (tip distance = (arm + white) / sin θ, per weight)
+wave_ease = 0.8           # ~> ~- : length of the ease onto the bar, x half a wave period
+wave_stub = 80            # ~> <~ : straight bar between the eased wave and the head notch
+wave_notch_bury = 60      # ~> <~ : how far that bar goes past the head notch
+wave_bar_join = 0         # ~- -~ : where the eased wave meets the straight bar
+
+[derive]
+# Bold / Italic are derived from the Regular outlines (monaco_liga/derive.py).
+bold_offset = 35      # uniform outward offset (units): stem 155 -> 225
+bold_tall = 1000      # glyphs taller than this (letters, digits: x-height 1117+) keep their top/bottom;
+                      # shorter marks (= ≡ < > + * ~ -) grow around their own centre
+bold_gap_keep = 0.9   # stacked bars (= ≡ ≈ ÷): each white gap keeps >= 90% of its Regular height
+bold_min_sb = 18      # a bold glyph is squeezed back if it would leave less side bearing
+italic_angle = 10     # degrees; ligatures are sheared with the letters
+italic_pivot = 558    # y that does not move (centre of `~`/math axis zone)
+
+[pitch]
+# Component-centre spacing factor for re-spaced punctuation groups
+# (1.0 = native cell pitch, smaller = optically tighter).
+default = 1.0
+"::" = 0.62
+"<|>" = 0.6           # Fira: `<` `|` `>` stay three separate glyphs, equal gaps
+"##" = 0.9
+"###" = 0.9
+"####" = 0.9
+"/=" = 0.85
+":::" = 0.66
+".." = 0.70
+"..." = 0.72
+"!!" = 0.62
+"??" = 0.80
+"?." = 0.78
+":=" = 0.70
+"||" = 0.55
+"//" = 0.62
+"///" = 0.66
+"/*" = 0.82
+"*/" = 0.82
+"#:" = 0.86
+"#!" = 0.86
+"++" = 0.62
+"+++" = 0.66
+"~=" = 0.92
+"..<" = 0.78
+"..=" = 0.78
+".?" = 0.80
+"!!." = 0.66
+";;" = 0.62
+"%%" = 0.90
+"**" = 0.72
+"***" = 0.74
+"*>" = 0.85
+"<*" = 0.85
+"<*>" = 0.82
+"<$" = 0.88
+"$>" = 0.88
+"<$>" = 0.84
+"<+" = 0.88
+"+>" = 0.88
+"<+>" = 0.84
+"<:" = 0.80
+":<" = 0.80
+":>" = 0.80
+">:" = 0.80
+"</" = 0.80
+"/>" = 0.80
+"</>" = 0.80
+"?=" = 0.82
+"^=" = 0.85
+"=!=" = 0.82
+"=:=" = 0.80
+"::=" = 0.72
+".=" = 0.75
+".-" = 0.75
+"<<" = 0.50
+">>" = 0.50
+"<<<" = 0.50
+">>>" = 0.50
+"#?" = 0.86
+"#=" = 0.86
+"#(" = 0.84
+"#[" = 0.84
+"#{" = 0.84
+"#_" = 0.86
+"#_(" = 0.86
+"]#" = 0.84
+
+[nerd]
+# "nerd"  : the 13 box-drawing / block glyphs Monaco has (─│┌┐└┘├┤┬┴┼█▒, drawn
+#           short: -197..1547) are replaced by the patcher's full-line versions, so
+#           U+2500..U+259F is one consistent set that tiles without gaps
+# "native": keep Monaco's 13 as they are (mixed set; vertical lines break)
+box = "nerd"
+patcher = "vendor/font-patcher-v3.5.1/font-patcher"
+flags = ["--complete"]          # default "Nerd Font" variant (icons may overhang 1 cell)
+family = "LigaMonaco Nerd Font"

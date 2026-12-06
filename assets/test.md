@@ -1,6 +1,6 @@
 ## Common
 ```
-Arithmetics ++ -- /= || ||= (Remove &&)
+Arithmetics ++ -- /= || ||= &&
 Scope -> => :: __
 Equality == === != =/= !==
 Comparison <= >= <=>
@@ -12,7 +12,7 @@ Bit operations << <<< <<= >> >>> >>= |= ^=
 ## Language-specific
 ```text
 JavaScript ** === !== ?.
-HTML </ <!-- </> --> /> (Remove www)
+HTML </ <!-- </> --> /> www
 Markdown # ## ### #### ####
          - -- ---
          = == ===
@@ -20,12 +20,13 @@ Java <> <~>
 C# ?. ??
 Ruby .. ... <=> (Not support =~ !~)
 Go :=
+Lua ~=
 Swift ..<
 Kotlin !! ?. ..
 R :::
 Scala =!= =:= ::: (Not support <:<)
 Rust ..= (Not support ::<)
-Clojure #{ #( #_ #_( #? #: .- ;; (Remove ~@)
+Clojure #{ #( #_ #_( #? #: .- ;; ~@
 Elixir <- -> |> <> (Not support #{})
 Haskell =>> =<< >>= <<= (Not support =>= =<=)
         <$ <$> $> <+ <+> +> <* <*> *>
@@ -36,3 +37,9 @@ Logic /\ \/ -| _|_ |- ||- |= ||=
 Other :> :< >: <: (Not support ::> <:: >::)
       {| |} #[ ]# ::= #! #= 
 ```
+## Contextual alternates
+```text
+Fl Tl Il   the `l` after F / T / I is shortened so it does not hit the arm
+```
+
+All 139 sequences are drawn in `assets/ligatures-dark.png` / `assets/ligatures-light.png`.
