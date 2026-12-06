@@ -314,25 +314,62 @@ def ne3(ctx, seq):
 @design("<=", ">=")
 def le_ge(ctx, seq):
     """variant "<="    : "native" (Monaco's own ≤ / ≥ layout, one cell wide, centred)
-                         | "wide" (same layout stretched to `le_wide_width`)
-       variant "<=bar" : "flat" (native baseline bar) | "slanted" (⩽: bar parallel
-                         to the lower arm, same vertical thickness as the arm)."""
+                         | "wide" (Fira-proportioned layout, wider & vertically
+                           balanced near the math axis, Monaco native strokes)
+       variant "<=bar" : "flat" (horizontal bar, Fira ss02 style)
+                         | "slanted" (⩽: bar parallel to lower arm, Fira default)."""
+    import math
     W = ctx.W
+    g = ctx.p["geometry"]
     var = ctx.p["variant"].get("<=", "native")
     bar = ctx.p["variant"].get("<=bar", "flat")
     if var == "native" and bar == "flat":
         glyph = "≤" if seq[0] == "<" else "≥"
         return [G.translate(ctx.n.c(glyph), W / 2, 0)]   # pure reuse
-    chev = _le_chevron(ctx, var == "wide")
-    cb = G.bbox([chev])
-    lb = ctx.n.le_bar
-    if bar == "flat":
-        parts = [[chev], [G.rect(cb[0], lb[1], cb[2], lb[3])]]
+
+    eq_h = ctx.n.eq_bars[0][1] - ctx.n.eq_bars[0][0]
+    eq_gap = ctx.n.eq_bars[1][0] - ctx.n.eq_bars[0][1]
+    if var == "wide":
+        width = g["le_wide_width"]
+        half_h = g["le_wide_half_h"]
+        y_center = g["le_wide_cy"]
+        stroke = ctx.n.chev_stroke
+        theta = math.atan2(half_h, width)
+        v = stroke / math.cos(theta)
+        tip_x = round(W - width / 2)
+        if bar == "flat":
+            gap = round(eq_gap * g["le_flat_gap_ratio"])
+            total_h = 2 * half_h + gap + eq_h
+            y0 = round(y_center - total_h / 2)
+            cy = y0 + eq_h + gap + half_h
+            chev = G.chevron(tip_x, cy, width, half_h, stroke, "<")
+            parts = [[chev], [G.rect(tip_x, y0, tip_x + width, y0 + eq_h)]]
+        else:
+            perp_gap = eq_gap * g["le_slant_gap_ratio"]
+            gap_v = perp_gap / math.cos(theta)
+            shift_y = v + gap_v
+            total_h = 2 * half_h + shift_y
+            y_bot = round(y_center - total_h / 2)
+            cy = y_bot + shift_y + half_h
+            chev = G.chevron(tip_x, cy, width, half_h, stroke, "<")
+            slope = half_h / width
+            x0 = tip_x + g["le_slant_inset"]
+            x1 = tip_x + width
+
+            def bar_top(x):
+                return cy - slope * (x - tip_x) - gap_v
+
+            parts = [[chev], [G.polygon([
+                (x0, bar_top(x0) - v), (x0, bar_top(x0)),
+                (x1, bar_top(x1)), (x1, bar_top(x1) - v),
+            ])]]
     else:
+        chev = G.translate(ctx.n.c("<"), W / 2, ctx.n.le_chev_dy)[0]
+        cb = G.bbox([chev])
         right = sorted(p[1] for p in chev if abs(p[0] - cb[2]) < 0.5)
         v = right[-1] - right[-2]                       # arm thickness (vertical)
         slope = (cb[3] - cb[1]) / 2 / (cb[2] - cb[0])
-        x0 = cb[0] + ctx.p["geometry"]["le_slant_inset"]
+        x0 = cb[0] + g["le_slant_inset"]
         x1 = cb[2]
 
         def top(x):  # top edge of the bar, ends at y = v on the right
@@ -916,20 +953,6 @@ def hash_under_paren(ctx, seq):
         else:
             hi = mid
     return _centre_parts(ctx, [hs, [G.rect(x0, u[1], round(lo), u[3])], ps], 3)
-
-
-def _le_chevron(ctx, wide):
-    """Chevron of ≤ in span coordinates (tip on the left, `<` form): the native
-    one raised as in Monaco's own ≤ and centred in 2 cells, or a generated one
-    `le_wide_width` wide with the native stroke."""
-    W = ctx.W
-    if not wide:
-        return G.translate(ctx.n.c("<"), W / 2, ctx.n.le_chev_dy)[0]
-    width = ctx.p["geometry"]["le_wide_width"]
-    lt = G.bbox(ctx.n.c("<"))
-    half_h = (lt[3] - lt[1]) / 2
-    cy = lt[1] + half_h + ctx.n.le_chev_dy
-    return G.chevron(round(W - width / 2), cy, width, half_h, ctx.n.chev_stroke, "<")
 
 
 @design("{|", "|}", fuse=False)
