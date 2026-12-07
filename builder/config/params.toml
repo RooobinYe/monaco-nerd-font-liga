@@ -34,8 +34,12 @@ www_span_ratio = 0.95     # www: run is this share of three loose w's ...
 www_gap = 60              # ... with this much white between neighbouring top terminals
 tilde_at_bury = 70        # ~@: how far the tilde tail reaches into the @ ring
 # --- brackets, shapes
-bracket_bar_gap = 150     # [| |] : gap between bracket stem and the inner stem
-brace_bar_gap = 160       # {| |} : white between the brace hooks and the bar
+bracket_bar_ext = 260     # [| |] : horizontal arm extension on the bracket (Fira proportion)
+bracket_bar_gap = 160     # [| |] : white between the extended bracket arms and the bar
+brace_bar_ext = 340       # {| |} : horizontal arm extension on the brace tips (Fira proportion)
+brace_bar_gap = 160       # {| |} : white between the extended brace hooks and the bar
+star3_outer_dy = -90      # *** : subtle downward shift on the outer two asterisks
+star3_mid_dy = 130        # *** : upward shift on the middle asterisk (asterism arch)
 diamond_overlap = 60      # <> : arm ends overlap when the chevrons meet
 triangle_overlap = 70     # |> <| : closing bar reaches this far into the arm ends
 tri_scale = 1.25          # |> <| ||> ...: triangle size relative to the native chevron
@@ -67,13 +71,13 @@ default = 1.0
 "###" = 0.9
 "####" = 0.9
 "/=" = 0.85
-":::" = 0.66
+":::" = 0.80
 ".." = 0.70
 "..." = 0.72
 "!!" = 0.62
 "??" = 0.80
 "?." = 0.78
-":=" = 0.70
+":=" = 0.86
 "||" = 0.55
 "//" = 0.62
 "///" = 0.66
@@ -81,13 +85,13 @@ default = 1.0
 "*/" = 0.82
 "#:" = 0.86
 "#!" = 0.86
-"++" = 0.62
-"+++" = 0.66
+"++" = 0.83
+"+++" = 0.83
 "~=" = 0.92
 "..<" = 0.78
 "..=" = 0.78
 ".?" = 0.80
-"!!." = 0.66
+"!!." = 0.88
 ";;" = 0.62
 "%%" = 0.90
 "**" = 0.72
@@ -112,13 +116,13 @@ default = 1.0
 "^=" = 0.85
 "=!=" = 0.82
 "=:=" = 0.80
-"::=" = 0.72
+"::=" = 0.88
 ".=" = 0.75
 ".-" = 0.75
-"<<" = 0.50
-">>" = 0.50
-"<<<" = 0.50
-">>>" = 0.50
+"<<" = 0.74
+">>" = 0.74
+"<<<" = 0.74
+">>>" = 0.74
 "#?" = 0.86
 "#=" = 0.86
 "#(" = 0.84

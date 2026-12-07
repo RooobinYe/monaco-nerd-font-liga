@@ -382,9 +382,19 @@ def le_ge(ctx, seq):
 
 # ============================================================ punctuation groups
 @design("::", ":::", "..", "...", "!!", "??", "?.", "//", "///", "/*", "*/",
-        "#:", "#!", "||", "**", "***", "##", "###", "####", fuse=False)
+        "#:", "#!", "||", "**", "##", "###", "####", fuse=False)
 def regroup(ctx, seq):
     return ctx.regroup(seq)
+
+
+@design("***", fuse=False)
+def triple_star(ctx, seq):
+    """Asterism-style arch (Fira proportion, adapted to Monaco's high `*`):
+    outer asterisks drop slightly and the middle rises so the arch reads clearly
+    without clipping above the line."""
+    g = ctx.p["geometry"]
+    od, md = g["star3_outer_dy"], g["star3_mid_dy"]
+    return ctx.regroup(seq, dys=[od, md, od])
 
 
 @design(":=", fuse=False)
@@ -404,9 +414,8 @@ def dashes(ctx, seq):
 
 @design("++", "+++")
 def pluses(ctx, seq):
-    """Joined double/triple plus (⧺): one continuous native bar, stems re-pitched;
-    the bar reaches past the outer stems by the native arm shortened by the same
-    pitch factor, so the ends stay in proportion with the tighter stems."""
+    """Joined double/triple plus (⧺): one continuous native bar, stems re-pitched
+    to Fira proportion (~0.83W), keeping full native outer arms."""
     n, W = len(seq), ctx.W
     plus = ctx.n.c("+")[0]
     pb = G.bbox([plus])
@@ -424,8 +433,7 @@ def pluses(ctx, seq):
         c = (i + 0.5) * W
         dx = round(mid + k * (c - mid) - c) + i * W
         stems.append((stem[0] + dx, stem[1] + dx))
-    a = round(arm * k)
-    parts = [[G.rect(stems[0][0] - a, ys[0], stems[-1][1] + a, ys[1])]]
+    parts = [[G.rect(stems[0][0] - arm, ys[0], stems[-1][1] + arm, ys[1])]]
     parts += [[G.rect(x0, pb[1], x1, pb[3])] for x0, x1 in stems]
     return parts
 
@@ -866,23 +874,30 @@ def tilde_family(ctx, seq):
 
 
 # ------------------------------------------------------------ bracket + bar
-@design("[|", "|]")
+def _extend_edge(cs, side, ext):
+    """Extend the flat vertical caps on the open edge of `[` `]` `{` `}` horizontally
+    by `ext` units without distorting any curves."""
+    b = G.bbox(cs)
+    edge = b[2] if side == "R" else b[0]
+    dx = ext if side == "R" else -ext
+    return [[(x + dx if abs(x - edge) <= 4 else x, y, on) for x, y, on in c] for c in cs]
+
+
+@design("[|", "|]", fuse=False)
 def bracket_bar(ctx, seq):
-    """⟦ ⟧: a second stem inside the bracket's mouth, `bracket_bar_gap` from the
-    inner edge of the native stem, running the full height of the bracket so it
-    closes on both arms; the figure is centred."""
+    """Fira-style `[|` / `|]`: the bracket's top and bottom arms extend by
+    `bracket_bar_ext` and a full-height bar stands `bracket_bar_gap` past them,
+    matching `{|` / `|}`."""
     left = seq[0] == "["
     br = seq[0] if left else seq[1]
-    bc = ctx.n.c(br)
+    g = ctx.p["geometry"]
+    bc = _extend_edge(ctx.n.c(br), "R" if left else "L", g["bracket_bar_ext"])
     bb = G.bbox(bc)
-    y = bb[1] + 0.5 * (bb[3] - bb[1])
-    xs = [x for x in range(int(bb[0]), int(bb[2]) + 1, 2) if G.inside(bc, x, y)]
-    edge = max(xs) if left else min(xs)         # inner edge of the stem
-    gap = ctx.p["geometry"]["bracket_bar_gap"]
     nb = ctx.n.bar
     bw = nb[2] - nb[0]
-    x0 = edge + gap if left else edge - gap - bw
-    return _centre_parts(ctx, [list(bc), [G.rect(x0, bb[1], x0 + bw, bb[3])]], 2)
+    bar = [G.rect(0, bb[1], bw, bb[3])]
+    parts = [bc, G.translate(bar, ctx.W, 0)] if left else [bar, G.translate(bc, ctx.W, 0)]
+    return ctx.space(parts, 2, gaps=[g["bracket_bar_gap"]])
 
 
 def _chev_theta(ctx):
@@ -924,9 +939,10 @@ def _fold(ctx, chev, bands, side):
 
 @design("<<", ">>", "<<<", ">>>", fuse=False)
 def chevron_runs(ctx, seq):
-    """≪ ⋘: native chevrons nested `_chev_gap` tip to tip, centred on their ink."""
-    gap = _chev_gap(ctx)
+    """≪ ⋘: native chevrons spaced by their configured pitch (never tighter than
+    `_chev_gap` so Bold keeps its white), centred on their ink."""
     W = ctx.W
+    gap = max(ctx.pitch(seq) * W, _chev_gap(ctx))
     parts = [ctx.comp(ch, i, round(-(W - gap) * i)) for i, ch in enumerate(seq)]
     return _centre_parts(ctx, parts, len(seq))
 
@@ -957,17 +973,19 @@ def hash_under_paren(ctx, seq):
 
 @design("{|", "|}", fuse=False)
 def brace_bar(ctx, seq):
-    """⦃ ⦄ without cutting the brace: the native brace stays whole and the bar
-    (same height as the brace) stands `brace_bar_gap` from its hooks."""
+    """Fira-style `{|` / `|}`: the native brace's top and bottom flat tips extend
+    by `brace_bar_ext` without altering its curves, and a full-height bar stands
+    `brace_bar_gap` past them."""
     left = seq[0] == "{"
     br = seq[0] if left else seq[1]
-    bb = G.bbox(ctx.n.c(br))
+    g = ctx.p["geometry"]
+    bc = _extend_edge(ctx.n.c(br), "R" if left else "L", g["brace_bar_ext"])
+    bb = G.bbox(bc)
     nb = ctx.n.bar
-    bar = [G.rect(nb[0], bb[1], nb[2], bb[3])]
-    parts = [ctx.comp(br, 0), G.translate(bar, ctx.W, 0)] if left else \
-            [G.translate(bar, 0, 0), ctx.comp(br, 1)]
-    gap = ctx.p["geometry"]["brace_bar_gap"]
-    return ctx.space(parts, 2, gaps=[gap])
+    bw = nb[2] - nb[0]
+    bar = [G.rect(0, bb[1], bw, bb[3])]
+    parts = [bc, G.translate(bar, ctx.W, 0)] if left else [bar, G.translate(bc, ctx.W, 0)]
+    return ctx.space(parts, 2, gaps=[g["brace_bar_gap"]])
 
 
 def _tri_parts(ctx, ch, bar_x, scale):
