@@ -5,9 +5,9 @@
 # so Bold automatically gets Bold strokes.  This file only holds design decisions.
 
 [variant]
-"<=" = "native"     # "native": Monaco's own ≤/≥ glyph centred in 2 cells
-                    # "wide"  : native ≤ layout stretched over both cells
-"<=bar" = "flat"    # bar under ≤/≥: "flat" (native) or "slanted" (⩽, parallel to the arm)
+"<=" = "wide"       # "native": Monaco's own ≤/≥ glyph centred in 2 cells
+                    # "wide"  : Fira-proportioned wider ≤/≥ (~1.09W) with Monaco strokes
+"<=bar" = "flat"    # bar under ≤/≥: "flat" (Fira ss02 style) or "slanted" (⩽, Fira default)
 "!=" = "long"       # ≠ slash length: "native" | "opbox" | "long"  (see designs.slash_span)
 "===" = "triple"    # "triple": joined ≡ (Monaco's own equivalence bars)
                     # "double": joined == bars, just longer
@@ -21,8 +21,12 @@ min_gap = 100             # white between two separate components never below th
 ne_overhang_native = 186  # Monaco's own ≠: slash 101..977 around bars 287..791
 ne_overhang_long = 528    # old Fira `!=` proportion (slash ≈ 3.1 × bar block)
 ne_desc_margin = 10       # ≠ slashes never go lower than this above the descender of `p`
-le_slant_inset = 60       # slanted ≤ bar: left end cut this far from the tip
-le_wide_width = 1900      # chevron width for the "wide" ≤ variant
+le_slant_inset = 0        # slanted ≤ bar: left end inset from the chevron tip
+le_wide_width = 1340      # chevron width for the "wide" ≤ variant (~1.09W, Fira proportion)
+le_wide_half_h = 575      # half height of the "wide" ≤ chevron (keeps Monaco slope ~0.43)
+le_wide_cy = 620          # vertical centre of the "wide" ≤ figure (near math axis 543)
+le_flat_gap_ratio = 0.85  # flat ≤ white gap between chevron and bar, x eq_gap
+le_slant_gap_ratio = 0.95 # slanted ⩽ perpendicular white gap, x eq_gap
 slash_eq_shift = 120      # /= /== "ne" variant: slash centre right of the `/` cell centre
 # --- restored ligatures (Fira Code 6.2 rules)
 amp_gap = 45              # && : white between the two interlocked & (never fused)
